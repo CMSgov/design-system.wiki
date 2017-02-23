@@ -2,4 +2,4 @@
 
 ### Tooling
 
-- [Documentation](/documentation)
+- [Documentation](documentation)
