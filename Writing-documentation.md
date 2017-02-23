@@ -59,7 +59,7 @@ For more info on writing KSS-compatible comments, [view the KSS Spec](https://gi
 
 To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always follow the description, or the title if there's no description
 
-The format for a flag is `@[flag-name]` `[value]`.
+The format for a flag is `@[flag-name] [value]`.
 
 **`@react-component [Component path]`**
 
