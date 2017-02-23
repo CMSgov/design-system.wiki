@@ -82,7 +82,7 @@ class Button extends React.Component {
 
 ### Props
 
-If applicable, you should always assign the [`propTypes` property])https://facebook.github.io/react/docs/typechecking-with-proptypes.html) to a component and specify its validators. Documentation will be auto-generated based on these `propTypes`. To include a description for a `prop`, include it as a comment above the key/value like so:
+If applicable, you should always assign the [`propTypes` property](https://facebook.github.io/react/docs/typechecking-with-proptypes.html) to a component and specify its validators. Documentation will be auto-generated based on these `propTypes`. To include a description for a `prop`, include it as a comment above the key/value like so:
 
 ```js
 Button.propTypes = {
