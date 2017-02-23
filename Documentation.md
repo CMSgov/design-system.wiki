@@ -1,6 +1,6 @@
 Documentation is automatically generated based on CSS and JS comments. In order for this to work, you need to follow some conventions defined by the tools we use to generate the documentation: [KSS](https://github.com/kss-node/kss-node) and [react-docgen](https://github.com/reactjs/react-docgen).
 
-## KSS Documentation
+# KSS Documentation
 
 KSS is the primary way you'll write documentation. We use KSS to parse Sass comment blocks to extract documentation, and it expects your comment block to follow this particular format:
 
@@ -65,17 +65,31 @@ The format for a flag is `@[flag-name]` `[value]`.
 
 This flag will include documentation extracted from the specified React component. The component path should be relative to the `src/scripts` directory.
 
-Example:
+# React Documentation
 
+Using `react-docgen`, we extract documentation from comments in your React JSX files. The documentation includes a description and info on the component's props.
+
+### Description
+
+To document a description for your component, include it on a line above the class definition like so:
+
+```js
+/**
+ * A Button component description
+ */
+class Button extends React.Component {
 ```
-/*
-Buttons
 
-Use buttons to signal actions.
+### Props
 
-@react-component components/Button.jsx
+If applicable, you should always assign the [`propTypes` property])https://facebook.github.io/react/docs/typechecking-with-proptypes.html) to a component and specify its validators. Documentation will be auto-generated based on these `propTypes`. To include a description for a `prop`, include it as a comment above the key/value like so:
 
-Style guide: components.buttons
-*/
+```js
+Button.propTypes = {
+  label: React.PropTypes.string.isRequired,
+  /**
+   * Overwrite the button's class attribute by providing your own 
+   */
+  className: React.PropTypes.string
+};
 ```
-
