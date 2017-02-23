@@ -61,7 +61,7 @@ To extend the default functionality of KSS, we've implemented support for custom
 
 The format for a flag is `@[flag-name]` `[value]`.
 
-**`@react-component` [Component path]**
+**`@react-component [Component path]`**
 
 This flag will include documentation extracted from the specified React component. The component path should be relative to the `src/scripts` directory.
 
