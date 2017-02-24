@@ -7,3 +7,4 @@
 ### Releases
 
 - [Release process](release-process)
+- [Versioning](versioning)
