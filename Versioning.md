@@ -1,6 +1,6 @@
 Both the `docs` and `core` package should reflect the same version number.
 
-To automatically increment the package versions, run:
+## Auto-increment package versions
 
 ```
 yarn run prerelease
