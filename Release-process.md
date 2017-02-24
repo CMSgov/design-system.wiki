@@ -9,7 +9,7 @@ yarn run prerelease
 Commit the release
 
 ```
-git commit -a -m "Prepare release v[1.0.0]"
+git commit -a -m "Prepare release v[1.1.0]"
 ```
 
 ### Create a release
