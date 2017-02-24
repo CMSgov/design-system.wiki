@@ -17,7 +17,7 @@ Markup:
 
 [Modifiers]
 
-Style guide: [Reference URI]
+Style guide: [Reference]
 */
 ```
 
@@ -48,8 +48,7 @@ Style guide: components.buttons
 }
 
 /*
-KSS doesn't care about this comment since it
-doesn't have a Reference URI
+KSS doesn't care about this comment since it doesn't have a Reference
 */
 ```
 
