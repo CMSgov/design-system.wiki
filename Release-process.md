@@ -4,6 +4,8 @@
 yarn run build
 ```
 
+TODO: This can be moved to a CI once that's setup.
+
 ### Create a release commit
 
 Increment package versions:
