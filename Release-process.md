@@ -8,6 +8,8 @@ yarn run build
 
 Increment package versions:
 
+(See ["Versioning"](versioning) for more info) 
+
 ```
 yarn run prerelease
 ```
