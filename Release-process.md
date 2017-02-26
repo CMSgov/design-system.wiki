@@ -1,3 +1,9 @@
+### Compile distribution assets
+
+```
+yarn run build
+```
+
 ### Create a release commit
 
 Increment package versions:
