@@ -56,13 +56,11 @@ For more info on writing KSS-compatible comments, [view the KSS Spec](https://gi
 
 ### `@flags`
 
-To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always follow the description, or the title if there's no description
+To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always come after the description.
 
-The format for a flag is `@[flag-name] [value]`.
+**`@react-component`**
 
-**`@react-component [Component path]`**
-
-This flag will include documentation extracted from the specified React component. The component path should be relative to the `src/scripts` directory.
+This flag indicates that the component has a corresponding React component and example. 
 
 # React Documentation
 
@@ -91,4 +89,19 @@ Button.propTypes = {
    */
   className: React.PropTypes.string
 };
+```
+
+# File naming and structure
+
+Name and structure components as follows in order for docs generation to work as expected. 
+
+For a component named "Foo", you would have the following:
+
+```
+└── components
+    └── Foo                     A directory holding all relevant files
+        ├── Foo.scss            Styling and KSS comments
+        ├── Foo.jsx             React component and react-docgen comments
+        ├── Foo.test.jsx        React component tests
+        └── Foo.example.jsx     Example component render function for docs
 ```
