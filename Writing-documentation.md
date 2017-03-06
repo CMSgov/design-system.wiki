@@ -13,7 +13,7 @@ KSS is the primary way you'll write documentation. We use KSS to parse Sass comm
 [@flags]
 
 Markup:
-[HTML snippet]
+[HTML or EJS snippet]
 
 [Modifiers]
 
@@ -53,6 +53,19 @@ KSS doesn't care about this comment since it doesn't have a Reference
 ```
 
 For more info on writing KSS-compatible comments, [view the KSS Spec](https://github.com/kss-node/kss/blob/spec/SPEC.md) or view existing KSS comments within this repo.
+
+### Markup
+
+Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
+
+EJS example:
+
+```
+Markup:
+<% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
+  <div class="ds-u-margin-<%= name %>--1"></div>
+<% }) -%>
+```
 
 ### `@flags`
 
