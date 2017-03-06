@@ -71,13 +71,8 @@ Markup:
 
 To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always come after the description.
 
-**`@hide-markup`**
-
-Hides the markup's code snippet in the generated documentation page.
-
-**`@react-component`**
-
-This flag indicates that the component has a corresponding React component and example. 
+- **`@hide-markup`** Hides the markup's code snippet in the generated documentation page.
+- **`@react-component`** This flag indicates that the component has a corresponding React component and example. 
 
 # React Documentation
 
