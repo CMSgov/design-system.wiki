@@ -13,7 +13,7 @@ Increment package versions:
 (See ["Versioning"](versioning) for more info) 
 
 ```
-yarn run prerelease
+yarn run bump
 ```
 
 Commit the release
