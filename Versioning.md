@@ -33,7 +33,7 @@ Example changes:
 ## Auto-increment package versions
 
 ```
-yarn run prerelease
+yarn run bump
 ```
 
 By default this does a patch version increment. For example, if the package version was `1.0.0`, it would become `1.0.1`.
@@ -41,7 +41,7 @@ By default this does a patch version increment. For example, if the package vers
 To do a minor version increment, run the following: 
 
 ```
-yarn run prerelease -- --type=minor
+yarn run bump -- --type=minor
 ```
 
 This would increment `1.0.0` to `1.1.0`
@@ -49,7 +49,7 @@ This would increment `1.0.0` to `1.1.0`
 To do a major version increment, run the following: 
 
 ```
-yarn run prerelease -- --type=major
+yarn run bump -- --type=major
 ```
 
 This would increment `1.0.0` to `2.0.0`
