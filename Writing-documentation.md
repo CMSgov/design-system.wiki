@@ -72,7 +72,9 @@ Markup:
 To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always come after the description.
 
 - **`@hide-markup`** Hides the markup's code snippet in the generated documentation page.
-- **`@react-component`** This flag indicates that the component has a corresponding React component and example. 
+- **`@react-component`** Indicates the component has a corresponding React component and example. 
+- **`@status [VALUE]`** Defines sevelopment status (ie. `Prototype`, `Alpha`, `Beta`)
+- **`@uswds [URL]`** Marks the component as a US Web Design Standard component. Enter the URL so the documentation can link to the corresponding USWDS page.
 
 # React Documentation
 
