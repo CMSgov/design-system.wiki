@@ -53,3 +53,11 @@ yarn run bump -- --type=major
 ```
 
 This would increment `1.0.0` to `2.0.0`
+
+To do a prerelease version increment, run the following:
+
+```
+yarn run bump -- --type=prerelease
+```
+
+This would increment `1.0.0-alpha.1` to `1.0.0-alpha.2`
