@@ -1,7 +1,8 @@
 ## Development
 
-### Tooling
+### Guidelines
 
+- [Guiding principles](guiding-development-principles)
 - [Writing documentation](writing-documentation)
 
 ### Releases
