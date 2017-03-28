@@ -4,7 +4,7 @@
 
 - [Guiding principles](guiding-development-principles)
 - [Writing documentation](writing-documentation)
-- [Coding guidelines](coding-guidenlines)
+- [Coding guidelines](coding-guidelines)
 
 ### Releases
 
