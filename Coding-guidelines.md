@@ -1,0 +1,3 @@
+## React
+
+- When possible, use [stateless functional components](https://facebook.github.io/react/docs/components-and-props.html#functional-and-class-components). When that's not possible, extend [`React.PureComponent`](https://facebook.github.io/react/docs/react-api.html#react.purecomponent). When that's not possible, then extend [`React.Component`](https://facebook.github.io/react/docs/react-api.html#react.component)
