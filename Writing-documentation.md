@@ -1,5 +1,20 @@
 Documentation for the design system's components are automatically generated from their CSS and JS comments. In order for this to work, you need to follow some conventions set by the tools we use to generate the documentation: [KSS](https://github.com/kss-node/kss-node) and [react-docgen](https://github.com/reactjs/react-docgen).
 
+# File naming
+
+Name and structure components as follows in order for docs generation to work as expected. 
+
+For a component named "Foo", you would have the following:
+
+```
+└── components
+    └── Foo                     A directory holding all relevant component files
+        ├── Foo.scss            Styling and KSS comment blocks
+        ├── Foo.jsx             React component
+        ├── Foo.test.jsx        React component tests
+        └── Foo.example.jsx     React component used to render an example
+```
+
 # CSS components
 
 [KSS](https://github.com/kss-node/kss-node) is the primary way documentation is written. They establish what pages get created and the content on those pages. We use KSS to parse CSS comment blocks to extract documentation, and it expects your comment block to follow this particular format:
@@ -34,7 +49,7 @@ To extend the default functionality of KSS, we've implemented support for custom
 Supported flags:
 
 - **`@hide-markup`** Hides the code snippet.
-- **`@react-component [COMPONENT DISPLAY NAME]`** Displays the React component's example and `PropType` documentation. Example: `@react-component Button`. See [File naming](#file-naming) below for more info.
+- **`@react-component [COMPONENT DISPLAY NAME]`** Displays the React component's example and `PropType` documentation. Example: `@react-component Button`. See [File naming](#file-naming) above for more info.
 - **`@status [VALUE]`** Displays a status badge. Example values: `prototype`, `alpha`, `beta`.
 - **`@uswds [URL]`** Marks the component as a US Web Design Standard component. Enter the URL so the documentation can link to the corresponding USWDS page.
 
@@ -50,6 +65,12 @@ Markup:
   <div class="ds-u-margin-<%= name %>--1"></div>
 <% }) -%>
 ```
+
+### Reference - URL's and hierarchy
+
+The reference defines the documentation site's structure. The expected format is `[Top-level slug].[Sub-page slug].[Page section slug]`. As you might be able to tell from the format, the documentation site supports a maximum of 2 levels of nesting. Pages nested a 3rd level will be displayed in the body of their parent page. 
+
+Pages generated from KSS comment blocks are ordered alphabetically, and page sections are displayed in the order in which they are in the CSS file.
 
 ### Example
 
@@ -113,19 +134,4 @@ Button.propTypes = {
    */
   className: React.PropTypes.string
 };
-```
-
-# File naming
-
-Name and structure components as follows in order for docs generation to work as expected. 
-
-For a component named "Foo", you would have the following:
-
-```
-└── components
-    └── Foo                     A directory holding all relevant component files
-        ├── Foo.scss            Styling and KSS comment blocks
-        ├── Foo.jsx             React component
-        ├── Foo.test.jsx        React component tests
-        └── Foo.example.jsx     React component used to render an example
 ```
