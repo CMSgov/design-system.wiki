@@ -75,7 +75,12 @@ Markup:
 
 ### Reference - URL's and hierarchy
 
-The reference defines the documentation site's structure. The expected format is `[Top-level slug].[Sub-page slug].[Page section slug]`. As you might be able to tell from the format, the documentation site supports a maximum of 2 levels of nesting. Pages nested a 3rd level will be displayed in the body of their parent page. 
+The reference defines the documentation site's structure. 
+
+The expected format is: 
+`[Top-level slug].[Sub-page slug].[Page section slug]` 
+
+As you might be able to tell from the format, the documentation site supports a maximum of 2 levels of nesting. Pages nested a 3rd level will be displayed in the body of their parent page. 
 
 Pages generated from KSS comment blocks are ordered alphabetically, and page sections are displayed in the order in which they are in the CSS file.
 
