@@ -78,7 +78,7 @@ Markup:
 The reference defines the documentation site's structure. 
 
 The expected format is: 
-`[Top-level slug].[Sub-page slug].[Page section slug]` 
+`[Top-level slug].[Subpage slug].[Page section slug]` 
 
 As you might be able to tell from the format, the documentation site supports a maximum of 2 levels of nesting. Pages nested a 3rd level will be displayed in the body of their parent page. 
 
