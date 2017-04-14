@@ -57,6 +57,13 @@ Supported flags:
 
 Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
 
+HTML example:
+
+```
+Markup:
+<button class="ds-c-button {{modifier}}">Button label</button>
+```
+
 EJS example:
 
 ```
