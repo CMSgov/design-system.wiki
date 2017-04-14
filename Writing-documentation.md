@@ -1,8 +1,8 @@
-Documentation is automatically generated based on CSS and JS comments. In order for this to work, you need to follow some conventions defined by the tools we use to generate the documentation: [KSS](https://github.com/kss-node/kss-node) and [react-docgen](https://github.com/reactjs/react-docgen).
+Documentation for the design system's components are automatically generated from their CSS and JS comments. In order for this to work, you need to follow some conventions set by the tools we use to generate the documentation: [KSS](https://github.com/kss-node/kss-node) and [react-docgen](https://github.com/reactjs/react-docgen).
 
-# KSS Documentation
+# CSS components
 
-KSS is the primary way you'll write documentation. We use KSS to parse Sass comment blocks to extract documentation, and it expects your comment block to follow this particular format:
+[KSS](https://github.com/kss-node/kss-node) is the primary way documentation is written. They establish what pages get created and the content on those pages. We use KSS to parse CSS comment blocks to extract documentation, and it expects your comment block to follow this particular format:
 
 ```css
 /*
@@ -21,7 +21,37 @@ Style guide: [Reference]
 */
 ```
 
-A real-world example of a KSS comment block is below:
+### Heading
+
+The heading is used for the title of a generated page or the heading if this is a subsection of a page. 
+
+This is a required field, but if you want to create a subsection without a heading, you can enter `---`.
+
+### `@flags`
+
+To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always come after the description.
+
+Supported flags:
+
+- **`@hide-markup`** Hides the code snippet.
+- **`@react-component [COMPONENT DISPLAY NAME]`** Displays the React component's example and `PropType` documentation. Example: `@react-component Button`. See [File naming](#file-naming) below for more info.
+- **`@status [VALUE]`** Displays a status badge. Example values: `prototype`, `alpha`, `beta`.
+- **`@uswds [URL]`** Marks the component as a US Web Design Standard component. Enter the URL so the documentation can link to the corresponding USWDS page.
+
+### Markup
+
+Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
+
+EJS example:
+
+```
+Markup:
+<% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
+  <div class="ds-u-margin-<%= name %>--1"></div>
+<% }) -%>
+```
+
+### Example
 
 ```css
 /*
@@ -54,33 +84,9 @@ KSS doesn't care about this comment since it doesn't have a Reference
 
 The example above would create a new documentation page with a URL path of `/components/buttons`.
 
-For more info on writing KSS-compatible comments, [view the KSS Spec](https://github.com/kss-node/kss/blob/spec/SPEC.md) or view existing KSS comments within this repo.
-
-### Markup
-
-Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
-
-EJS example:
-
-```
-Markup:
-<% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
-  <div class="ds-u-margin-<%= name %>--1"></div>
-<% }) -%>
-```
-
-### `@flags`
-
-To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always come after the description.
-
-- **`@hide-markup`** Hides the markup's code snippet in the generated documentation page.
-- **`@react-component [COMPONENT DISPLAY NAME]`** Indicates the component has a corresponding React component and example. Example: `@react-component Button`. See [File naming](#file-naming) below for more info.
-- **`@status [VALUE]`** Selects the status badge to display on the documentation page. Example values: `prototype`, `alpha`, `beta`.
-- **`@uswds [URL]`** Marks the component as a US Web Design Standard component. Enter the URL so the documentation can link to the corresponding USWDS page.
-
 ----
 
-# React Documentation
+# React components
 
 Using [`react-docgen`](https://github.com/reactjs/react-docgen), we extract documentation from comments in React component files. The documentation can include an overall description and a description for each of the component's `propTypes`.
 
