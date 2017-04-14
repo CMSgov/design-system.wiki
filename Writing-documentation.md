@@ -42,7 +42,7 @@ The heading is used for the title of a generated page or the heading if this is 
 
 This is a required field, but if you want to create a subsection without a heading, you can enter `---`.
 
-### `@flags`
+### @flags
 
 To extend the default functionality of KSS, we've implemented support for custom flags. Flags should always come after the description.
 
@@ -134,7 +134,7 @@ To document a description for your component, include it on a line above the cla
 export class Button extends React.PureComponent {
 ```
 
-### `PropTypes`
+### propTypes
 
 If a React component expects any `props`, you should document them within the component's [`propTypes` property](https://facebook.github.io/react/docs/typechecking-with-proptypes.html). To include a description for a `prop`, include it as a comment above the key/value like so:
 
