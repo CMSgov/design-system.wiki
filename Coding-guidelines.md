@@ -1,3 +1,9 @@
+The CSS coding guidelines for this project try to stay as consistent with [those used by 18F](https://github.com/18F/stylelint-rules). In some cases we've made the decision to be more strict than 18F, using some of [GitHub's stylelint guidelines](https://github.com/primer/stylelint-config-primer). You can [view a full list of stylelint rules here](https://stylelint.io/user-guide/rules).
+
+JavaScript coding guidelines are enforced using [Nava's ESLint ruleset](https://github.com/navahq/eslint-config-nava), which very closely resembles [StandardJS](http://standardjs.com/). You can [view a full list of ESLint rules here](http://eslint.org/docs/rules/).
+
+These should be treated as guides — rules can be modified according to project needs.
+
 ## React
 
 - Always use JSX syntax (don't use `React.createElement`)
