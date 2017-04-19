@@ -1,4 +1,15 @@
+Our coding guidelines are enforced by our linting process, which gets ran automatically when a pull request is created. You can also manually run the linter by running `yarn test`. 
+
 These should be treated as guides — rules can be modified according to project needs.
+
+## Tooling
+
+To make it easier to catch issues early, we suggest integrating linting tools into your IDE. 
+
+- Sublime Text
+  - [SublimeLinter](http://www.sublimelinter.com)
+  - [SublimeLinter-eslint](https://github.com/roadhump/SublimeLinter-eslint)
+  - [SublimeLinter-contrib-stylelint](https://github.com/kungfusheep/SublimeLinter-contrib-stylelint)
 
 ## CSS
 
