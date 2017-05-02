@@ -22,6 +22,10 @@ yarn run build
 git commit -a -m "Prepare release v[1.1.0]"
 ```
 
+## Publish documentation to S3
+
+Copy the documentation from the `packages/docs/build` directory and upload it to the docs S3 bucket.
+
 ## Create a GitHub release
 
 #### Create and merge a pull request against `master`
@@ -34,9 +38,17 @@ git commit -a -m "Prepare release v[1.1.0]"
 #### Create a release
 
 1. Draft a new release on GitHub
-2. For the tag, use the format `v*` (ie. `v1.1.0`)
-3. For the title, use the release number (ie. `1.1.0`)
-4. Publish the release
+1. For the tag, use the format `v*` (ie. `v1.1.0`)
+1. For the title, use the release number (ie. `1.1.0`)
+1. Follow the format below for the release notes:
+  - ```
+    ### [Documentation](LINK TO DOCS) 👉
+    ## 🚀 Added
+    ## 🚨 Breaking changes
+    ## 💅 Changes
+    ## 🛠 Fixed
+    ```
+1. Publish the release
 
 ## Publish to NPM
 
