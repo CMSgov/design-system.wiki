@@ -1,5 +1,7 @@
 # Steps for creating a new release
 
+## Create a release commit
+
 #### Increment package versions:
 
 ```
@@ -20,6 +22,8 @@ yarn run build
 git commit -a -m "Prepare release v[1.1.0]"
 ```
 
+## Create a GitHub release
+
 #### Create and merge a pull request against `master`
 
 1. For the pull request title, use the version (ie. `v1.1.0`)
@@ -34,7 +38,7 @@ git commit -a -m "Prepare release v[1.1.0]"
 3. For the title, use the release number (ie. `1.1.0`)
 4. Publish the release
 
-#### Publish to NPM
+## Publish to NPM
 
 From the root of your local git repo, run the following to publish the release to NPM.
 
