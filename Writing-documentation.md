@@ -48,6 +48,7 @@ To extend the default functionality of KSS, we've implemented support for custom
 
 Supported flags:
 
+- **`@hide-example`** Hides the example and code snippet. Useful for rendering just the prop docs for React components.
 - **`@hide-markup`** Hides the code snippet.
 - **`@react-component [COMPONENT DISPLAY NAME]`** Displays the React component's example and `PropType` documentation. Example: `@react-component Button`. See [File naming](#file-naming) above for more info.
 - **`@status [VALUE]`** Displays a status badge. Example values: `prototype`, `alpha`, `beta`.
