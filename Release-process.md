@@ -31,7 +31,7 @@ Copy the documentation from the `packages/docs/build` directory and upload it to
 #### Create and merge a pull request against `master`
 
 1. For the pull request title, use the version (ie. `v1.1.0`)
-2. Merge using GitHub's "merge commit" option
+2. Merge using GitHub's **merge commit** option
    - For the commit **title**, use the version (ie. `v1.1.0`)
    - For the commit **description**, enter the pull request's number. (You can simply move the default merge commit title to the description).
 
