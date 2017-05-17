@@ -57,3 +57,5 @@ From the root of your local git repo, run the following to publish the release t
 ```
 ./scripts/publish.sh
 ```
+
+You should only ever publish the `master` branch to NPM. (The script mentioned above will checkout the `master` branch automatically).
