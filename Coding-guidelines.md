@@ -30,3 +30,7 @@ JavaScript coding guidelines are enforced using [Nava's ESLint ruleset](https://
   - `getDefaultProps()`
   - `componentWillMount()`
   - `render()`
+- Each component is exported twice, to support different ways developers might import it:
+  - A named export. For example: `export function Button(props) {`
+  - A default export. For example: `export default Button`
+- Each component is exported from `components/index.js`
