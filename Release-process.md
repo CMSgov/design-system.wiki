@@ -22,10 +22,6 @@ yarn run build
 git commit -a -m "Prepare release v[1.1.0]"
 ```
 
-## Publish documentation to S3
-
-Copy the documentation from the `packages/docs/build` directory and upload it to the docs S3 bucket.
-
 ## Create a GitHub release
 
 #### Create and merge a pull request against `master`
