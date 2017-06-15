@@ -34,3 +34,4 @@ JavaScript coding guidelines are enforced using [Nava's ESLint ruleset](https://
   - A named export. For example: `export function Button(props) {`
   - A default export. For example: `export default Button`
 - Each component is exported from `components/index.js`
+- Follow the conventions of HTML as much as possible when naming your component's props. If you have a boolean prop, its presence should mean true. This is the case in HTML with attributes like `selected`, `required`, and `checked`.
