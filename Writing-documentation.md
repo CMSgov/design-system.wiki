@@ -123,6 +123,10 @@ KSS doesn't care about this comment since it doesn't have a Reference
 
 The example above would create a new documentation page with a URL path of `/components/buttons`.
 
+#### Additional references
+
+- [Build a Style Guide Straight from Sass](https://css-tricks.com/build-style-guide-straight-sass)
+
 ----
 
 # React components
