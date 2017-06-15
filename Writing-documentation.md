@@ -154,6 +154,8 @@ Button.propTypes = {
 };
 ```
 
+For internal/private props that you don't want to be displayed in the documentation, prefix the prop with an underscore (ie. `_parentDefaultSelectedId`).
+
 ----
 
 # Markdown pages
