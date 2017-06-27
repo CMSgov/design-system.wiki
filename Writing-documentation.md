@@ -61,10 +61,8 @@ Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
 <details>
 <summary>HTML example</summary>
 <pre>
-<code>
 Markup:
 <button class="ds-c-button {{modifier}}">Button label</button>
-</code>
 </pre>
 </details>
 
