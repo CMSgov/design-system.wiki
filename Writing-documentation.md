@@ -70,12 +70,10 @@ Markup:
 <details>
 <summary>EJS example</summary>
 <pre>
-<code>
 Markup:
 &lt;% ['bottom', 'left', 'right', 'top'].forEach(name =&gt; { -%&gt;
   &lt;div class=&quot;ds-u-margin-&lt;%= name %&gt;--1&quot;&gt;&lt;/div&gt;
 &lt;% }) -%&gt;
-</code>
 </pre>
 </details>
 
@@ -99,7 +97,6 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 <details>
 <summary>View example</summary>
 <pre>
-<code>
 /*
 ---
 
@@ -121,7 +118,6 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 
 Style guide: components.component-name-goes-here.guidance
 */
-</code>
 </pre>
 </details>
 
@@ -132,7 +128,6 @@ The example below would create a new documentation page with a URL path of `/com
 <details>
 <summary>View example</summary>
 <pre>
-<code>
 /*
 Buttons
 
@@ -159,7 +154,6 @@ Style guide: components.buttons
 /*
 KSS doesn't care about this comment since it doesn't have a Reference
 */
-</code>
 </pre>
 </details>
 
