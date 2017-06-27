@@ -59,24 +59,27 @@ Supported flags:
 Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
 
 <details>
-<summary>View HTML example</summary>
+<summary>HTML example</summary>
 <pre>
 <code>
 Markup:
 <button class="ds-c-button {{modifier}}">Button label</button>
-```
 </code>
 </pre>
 </details>
 
-EJS example:
 
-```
+<details>
+<summary>EJS example</summary>
+<pre>
+<code>
 Markup:
 <% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
   <div class="ds-u-margin-<%= name %>--1"></div>
 <% }) -%>
-```
+</code>
+</pre>
+</details>
 
 ### Reference - URL's and hierarchy
 
@@ -95,6 +98,8 @@ To add content to the "Guidance" tab of a page, the page section's slug should b
 
 In general, the guidance comment block should be placed at the end of the CSS file and conform to the following format:
 
+<details>
+<summary>HTML example</summary>
 ```css
 /*
 ---
@@ -119,6 +124,7 @@ Style guide: components.component-name-goes-here.guidance
 */
 
 ```
+</details>
 
 ### Example
 
