@@ -100,9 +100,9 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 /*
 ---
 
-## When to use
+\## When to use
 
-- List typical use cases for this component
+\- List typical use cases for this component
 
 ## When to consider alternatives
 
