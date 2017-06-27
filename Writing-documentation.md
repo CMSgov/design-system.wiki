@@ -58,12 +58,16 @@ Supported flags:
 
 Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
 
-HTML example:
-
-```
+<details>
+<summary>View HTML example</summary>
+<pre>
+<code>
 Markup:
 <button class="ds-c-button {{modifier}}">Button label</button>
 ```
+</code>
+</pre>
+</details>
 
 EJS example:
 
