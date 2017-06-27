@@ -74,9 +74,9 @@ Markup:
 <pre>
 <code>
 Markup:
-<% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
-  <div class="ds-u-margin-<%= name %>--1"></div>
-<% }) -%>
+&lt;% ['bottom', 'left', 'right', 'top'].forEach(name =&gt; { -%&gt;
+  &lt;div class=&quot;ds-u-margin-&lt;%= name %&gt;--1&quot;&gt;&lt;/div&gt;
+&lt;% }) -%&gt;
 </code>
 </pre>
 </details>
