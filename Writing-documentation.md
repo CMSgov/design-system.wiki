@@ -104,17 +104,17 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 
 \- List typical use cases for this component
 
-## When to consider alternatives
+\## When to consider alternatives
 
-- List commonly confused use cases where an alternative component would be a better solution
+\- List commonly confused use cases where an alternative component would be a better solution
 
-## Guidance
+\## Guidance
 
-- List any design or content guidelines related to how this component should be used
+\- List any design or content guidelines related to how this component should be used
 
-## Accessibility
+\## Accessibility
 
-- List any accessibility considerations like required keyboard functionality, ARIA attributes, etc
+\- List any accessibility considerations like required keyboard functionality, ARIA attributes, etc
 
 Style guide: components.component-name-goes-here.guidance
 */
