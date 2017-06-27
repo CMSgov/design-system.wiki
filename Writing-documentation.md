@@ -91,7 +91,7 @@ To add content to the "Guidance" tab of a page, the page section's slug should b
 
 In general, the guidance comment block should be placed at the end of the CSS file and conform to the following format:
 
-```
+```css
 /*
 ---
 
