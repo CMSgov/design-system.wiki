@@ -85,10 +85,36 @@ As you might be able to tell from the format, the docs site supports a maximum o
 
 Pages generated from KSS comment blocks are ordered alphabetically, and page sections are displayed in the order in which they are in the CSS file.
 
-#### Tabs
+### Guidance tabs
 
-To add content to the "Guidance" tab of a page, the page section slug should begin with `guidance`. For example: `components.buttons.guidance`
+To add content to the "Guidance" tab of a page, the page section's slug should begin with `guidance`. For example: `components.buttons.guidance`
 
+In general, the guidance comment block should be placed at the end of the CSS file and conform to the following format:
+
+```
+/*
+---
+
+## When to use
+
+- List typical use cases for this component
+
+## When to consider alternatives
+
+- List commonly confused use cases where an alternative component would be a better solution
+
+## Guidance
+
+- List any design or content guidelines related to how this component should be used
+
+## Accessibility
+
+- List any accessibility considerations like required keyboard functionality, ARIA attributes, etc
+
+Style guide: components.component-name-goes-here.guidance
+*/
+
+```
 
 ### Example
 
