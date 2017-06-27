@@ -60,21 +60,22 @@ Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
 
 <details>
 <summary>HTML example</summary>
-<pre>
+
+```
 Markup:
 <button class="ds-c-button {{modifier}}">Button label</button>
-</pre>
+```
 </details>
 
 
 <details>
 <summary>EJS example</summary>
-<pre>
-Markup:
-&lt;% ['bottom', 'left', 'right', 'top'].forEach(name =&gt; { -%&gt;
-  &lt;div class=&quot;ds-u-margin-&lt;%= name %&gt;--1&quot;&gt;&lt;/div&gt;
-&lt;% }) -%&gt;
-</pre>
+
+```
+<% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
+  <div class="ds-u-margin-<%= name %>--1"></div>
+<% }) -%>
+```
 </details>
 
 ### Reference - URL's and hierarchy
@@ -96,29 +97,31 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 
 <details>
 <summary>View example</summary>
-<pre>
+
+```css
 /*
 ---
 
-\## When to use
+## When to use
 
-\- List typical use cases for this component
+- List typical use cases for this component
 
-\## When to consider alternatives
+## When to consider alternatives
 
-\- List commonly confused use cases where an alternative component would be a better solution
+- List commonly confused use cases where an alternative component would be a better solution
 
-\## Guidance
+## Guidance
 
-\- List any design or content guidelines related to how this component should be used
+- List any design or content guidelines related to how this component should be used
 
-\## Accessibility
+## Accessibility
 
-\- List any accessibility considerations like required keyboard functionality, ARIA attributes, etc
+- List any accessibility considerations like required keyboard functionality, ARIA attributes, etc
 
 Style guide: components.component-name-goes-here.guidance
 */
-</pre>
+```
+
 </details>
 
 ### Example
@@ -127,7 +130,8 @@ The example below would create a new documentation page with a URL path of `/com
 
 <details>
 <summary>View example</summary>
-<pre>
+
+```css
 /*
 Buttons
 
@@ -154,7 +158,7 @@ Style guide: components.buttons
 /*
 KSS doesn't care about this comment since it doesn't have a Reference
 */
-</pre>
+```
 </details>
 
 #### Additional references
