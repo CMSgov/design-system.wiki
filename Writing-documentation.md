@@ -99,8 +99,9 @@ To add content to the "Guidance" tab of a page, the page section's slug should b
 In general, the guidance comment block should be placed at the end of the CSS file and conform to the following format:
 
 <details>
-<summary>HTML example</summary>
-```css
+<summary>View example</summary>
+<pre>
+<code>
 /*
 ---
 
@@ -122,13 +123,18 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 
 Style guide: components.component-name-goes-here.guidance
 */
-
-```
+</code>
+</pre>
 </details>
 
 ### Example
 
-```css
+The example below would create a new documentation page with a URL path of `/components/buttons`.
+
+<details>
+<summary>View example</summary>
+<pre>
+<code>
 /*
 Buttons
 
@@ -155,9 +161,9 @@ Style guide: components.buttons
 /*
 KSS doesn't care about this comment since it doesn't have a Reference
 */
-```
-
-The example above would create a new documentation page with a URL path of `/components/buttons`.
+</code>
+</pre>
+</details>
 
 #### Additional references
 
