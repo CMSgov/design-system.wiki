@@ -121,6 +121,11 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 - List any accessibility considerations like required 
   keyboard functionality, ARIA attributes, etc
 
+## Themeing
+
+- List any Sass variables a developer could override 
+  to customize the appearance of the component
+
 ## Future research
 
 - Optionally list any suggestions for future research 
