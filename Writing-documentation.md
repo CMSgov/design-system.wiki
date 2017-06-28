@@ -108,27 +108,34 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 
 ## When to consider alternatives
 
-- List commonly confused use cases where an alternative component would be a better solution
+- List commonly confused use cases where an alternative 
+  component would be a better solution
 
 ## Guidance
 
-- List any design or content guidelines related to how this component should be used
+- List any design or content guidelines related to how 
+  this component should be used
 
 ## Accessibility
 
-- List any accessibility considerations like required keyboard functionality, ARIA attributes, etc
+- List any accessibility considerations like required 
+  keyboard functionality, ARIA attributes, etc
 
 ## Future research
 
-- Optionally list any suggestions for future research that could mature and extend the component
+- Optionally list any suggestions for future research 
+  that could mature and extend the component
 
 ## Related patterns
 
-- List any related components or utility classes that connects with the component, whether as a parent, sibling, or child within the pattern's taxonomy.
+- List any related components or utility classes that 
+  connect with the component, whether as a parent, sibling, 
+  or child within the pattern's taxonomy.
 
 ## Learn more
 
-- List any links that served as inspiration, references, or research related to this component.
+- List any links that served as inspiration, references, 
+  or research related to this component.
 
 Style guide: components.component-name-goes-here.guidance
 */
