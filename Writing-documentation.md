@@ -118,6 +118,18 @@ In general, the guidance comment block should be placed at the end of the CSS fi
 
 - List any accessibility considerations like required keyboard functionality, ARIA attributes, etc
 
+## Future research
+
+- Optionally list any suggestions for future research that could mature and extend the component
+
+## Related patterns
+
+- List any related components or utility classes that connects with the component, whether as a parent, sibling, or child within the pattern's taxonomy.
+
+## Learn more
+
+- List any links that served as inspiration, references, or research related to this component.
+
 Style guide: components.component-name-goes-here.guidance
 */
 ```
