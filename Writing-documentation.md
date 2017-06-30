@@ -89,9 +89,11 @@ As you might be able to tell from the format, the docs site supports a maximum o
 
 Pages generated from KSS comment blocks are ordered alphabetically, and page sections are displayed in the order in which they are in the CSS file.
 
-### Guidance tabs
+### Guidance
 
 To add content to the "Guidance" tab of a page, the page section's slug should begin with `guidance`. For example: `components.buttons.guidance`
+
+To link to another documentation page, you can prefix the relative url with `{{root}}` to have the correct path added to the URL when the site is generated. For example: `{{root}}/components/button`
 
 In general, the guidance comment block should be placed at the end of the CSS file and conform to the following format:
 
