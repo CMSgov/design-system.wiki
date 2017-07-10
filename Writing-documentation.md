@@ -28,7 +28,7 @@ For a component named "Foo", you would have the following:
 [@flags]
 
 Markup:
-[HTML or EJS snippet]
+[Inline HTML/EJS or filename]
 
 [Modifiers]
 
@@ -72,6 +72,7 @@ Markup:
 <summary>Inline EJS example</summary>
 
 ```
+Markup:
 <% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
   <div class="ds-u-margin-<%= name %>--1"></div>
 <% }) -%>
