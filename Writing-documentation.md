@@ -78,6 +78,16 @@ Markup:
 ```
 </details>
 
+You can also write the markup example in a separate file, relative to the CSS file:
+
+<details>
+<summary>HTML file example</summary>
+
+```
+Markup: button.example.html
+```
+</details>
+
 ### Reference - URL's and hierarchy
 
 The `reference` defines the documentation site's structure. 
