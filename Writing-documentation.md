@@ -56,10 +56,10 @@ Supported flags:
 
 ### Markup
 
-Markup examples can be written in plain HTML or [EJS](http://ejs.co/).
+Markup examples can be written in plain HTML or [EJS](http://ejs.co/). The markup can be written inline or within a separate `.html` or `.ejs` file, relative to the CSS file:
 
 <details>
-<summary>HTML example</summary>
+<summary>Inline HTML example</summary>
 
 ```
 Markup:
@@ -69,7 +69,7 @@ Markup:
 
 
 <details>
-<summary>EJS example</summary>
+<summary>Inline EJS example</summary>
 
 ```
 <% ['bottom', 'left', 'right', 'top'].forEach(name => { -%>
@@ -78,13 +78,11 @@ Markup:
 ```
 </details>
 
-You can also write the markup example in a separate file, relative to the CSS file:
-
 <details>
 <summary>HTML file example</summary>
 
 ```
-Markup: button.example.html
+Markup: Button.example.html
 ```
 </details>
 
