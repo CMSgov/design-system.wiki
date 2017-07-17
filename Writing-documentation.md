@@ -243,11 +243,12 @@ The format of these markdown pages follow the same format as Jekyll pages:
 
 ### Front-matter
 
-At the top of the Markdown page is YAML "front-matter". This defines the page's title and any other page properties (like `weight` or any support [flags](#flags)). Front-matter must be wrapped between these triple-dashed lines. For example:
+At the top of the Markdown page is YAML "front-matter". This defines the page's title and any other page properties (like `markup`, `weight`, or any support [flags](#flags)). Front-matter must be wrapped between these triple-dashed lines. For example:
 
 ```
 ---
 title: Hello world
+markup: hello-world.example.html
 weight: 100
 ---
 ```
