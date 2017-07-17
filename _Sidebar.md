@@ -1,7 +1,7 @@
 ## Contributing
 
 - [Guiding principles](guiding-development-principles)
-- [Pattern lifecycle](pattern-lifecyle)
+- [Pattern lifecycle](Pattern-lifecycle)
 - [Coding guidelines](coding-guidelines)
 - [Writing documentation](writing-documentation)
 
