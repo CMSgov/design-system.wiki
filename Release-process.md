@@ -2,18 +2,12 @@
 
 ## Create a release commit
 
-#### Increment package versions:
+#### Run prepublish script
+
+From the root of your local git repo, run the following to bump the [version](versioning), build the documentation, and transpile + bundle `dist` assets.
 
 ```
-yarn run bump -- --type=prerelease
-```
-
-(See ["Versioning"](versioning) for more info) 
-
-#### Build documentation and bundle assets:
-
-```
-yarn run build
+./scripts/prepublish.sh
 ```
 
 #### Commit and push to `staging` branch:
@@ -48,10 +42,10 @@ git commit -a -m "Prepare release v[1.1.0]"
 
 ## Publish to NPM
 
-From the root of your local git repo, run the following to publish the release to NPM.
+From the root of your local git repo, run the following to publish the release to NPM. This will run `npm publish` for each public package in `packages/`. 
+
+You should only ever publish the `master` branch to NPM. The script mentioned below will checkout the `master` branch if it isn't currently the `HEAD`.
 
 ```
 ./scripts/publish.sh
 ```
-
-You should only ever publish the `master` branch to NPM. (The script mentioned above will checkout the `master` branch automatically).
