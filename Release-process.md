@@ -30,15 +30,15 @@ git commit -a -m "Prepare release v[1.1.0]"
 1. Draft a new release on GitHub
 1. For the tag, use the format `v*` (ie. `v1.1.0`)
 1. For the title, use the release number (ie. `1.1.0`)
-1. Follow the format below for the release notes:
-  - ```
-    ### [Documentation](LINK TO DOCS) 👉
-    ## 🚀 Added
-    ## 🚨 Breaking changes
-    ## 💅 Changes
-    ## 🛠 Fixed
-    ```
-1. Publish the release
+1. Follow the format below for the release notes, then publish.
+
+  ```
+  ## 🚀 Added
+  ## 🚨 Breaking changes
+  ## 💅 Changes
+  ## 🛠 Fixed
+  ## 📦 Internal
+  ```
 
 ## 3) Publish to NPM
 
