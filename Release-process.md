@@ -1,6 +1,6 @@
-# Steps for creating a new release
+Below are the steps for creating a new release and publishing it to NPM.
 
-## Create a release commit
+## 1) Create a release commit
 
 #### Run prepublish script
 
@@ -16,7 +16,7 @@ From the root of your local git repo, run the following to bump the [version](ve
 git commit -a -m "Prepare release v[1.1.0]"
 ```
 
-## Create a GitHub release
+## 2) Create a GitHub release
 
 #### Create and merge a pull request against `master`
 
@@ -40,7 +40,7 @@ git commit -a -m "Prepare release v[1.1.0]"
     ```
 1. Publish the release
 
-## Publish to NPM
+## 3) Publish to NPM
 
 From the root of your local git repo, run the following to publish the release to NPM. This will run `npm publish` for each public package in `packages/`. 
 
