@@ -4,9 +4,9 @@ _If you'd like to provide feedback on these principles, please [open a GitHub is
 
 ## Compatible with existing codebases
 
-A developer should be able to include the design system into an existing codebase without causing unintended changes. Adding the design system's CSS shouldn't all of a sudden change a bunch of an existing site's styles. Implementing the design system should be a very deliberate process. 
+A developer should be able to import the design system into an existing codebase without causing unintended visual changes. Implementing the design system should be a deliberate process and developers should be able to incrementally add the design system to an existing site. 
 
-For example, the design system doesn't style base HTML elements (`body`, `h1`) because an existing codebase likely already has CSS rules for those elements and we can't predict the intentions of those rulesets. If the design system were to introduce styles for base elements there's a good chance it would introduce conflicts and unintended side effects. The solution then is to only use class selectors (`.ds-base`, `.ds-h1`) in the design system, which then allows a developer to choose where the design system's styles are applied.
+For example, the design system avoids styling base HTML elements (`body`, `h1`) because an existing codebase likely already has CSS rulesets for those elements and we can't predict the intentions of those rulesets. The solution then is to only use namespaced class selectors (`.ds-base`, `.ds-h1`, `.ds-c-button`) which allows a developer to choose where the design system's styles are applied.
 
 ## Favor clarity over succinctness
 
