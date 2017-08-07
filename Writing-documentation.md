@@ -52,7 +52,7 @@ Supported flags:
 - **`@hide-markup`** Hides the code snippet.
 - **`@react-component [COMPONENT DISPLAY NAME]`** Displays the React component's example and `PropType` documentation. Example: `@react-component Button`. See [File naming](#file-naming) above for more info.
 - **`@responsive`** Renders breakpoint toggles for the markup example.
-- **`@status [VALUE]`** Displays a status badge. Example values: `prototype`, `alpha`, `beta`.
+- **`@status [VALUE]`** Displays a status badge. Supported values: `alpha`, `beta`.
 - **`@uswds [URL]`** Marks the component as a US Web Design Standard component. Enter the URL so the documentation can link to the corresponding USWDS page.
 
 ### Markup
