@@ -33,7 +33,7 @@ Example changes:
 ## Auto-increment package versions
 
 ```
-yarn run bump
+./scripts/prepublish.sh
 ```
 
 This will prompt you to select the version bump type and update the versions in all `package.json` files in the repo.
