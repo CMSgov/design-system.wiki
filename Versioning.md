@@ -1,5 +1,3 @@
-All packages within `packages/` should reflect the same version number.
-
 ## Semantic Versioning
 
 #### Patch release
@@ -11,6 +9,8 @@ Example changes:
 - Backwards compatible Sass bug fixes
 - Tiny visual changes to make the UI more consistent
 
+For patch releases, only packages that have changed since the last release should have their versions incremented.
+
 #### Minor release
 Backwards compatible new functionality, newly deprecated APIs, or substantial new functionality/improvements to private code: Increment the middle number, e.g. `1.1.0`
 
@@ -19,6 +19,8 @@ Example changes:
 - Addition of a new component
 - New classes, global variables, mixins, functions, or deprecated code
 - Minor visual changes to existing components
+
+For minor releases, all package versions should be incremented, including packages that haven't changed since the previous release.
 
 #### Major release
 
@@ -29,6 +31,7 @@ Example changes:
 - Renamed or removed classes, mixins, functions, placeholders, or global variables. 
 - Major visual changes to existing components
 
+For major releases, all package versions should be incremented, including packages that haven't changed since the previous release.
 
 ## Auto-increment package versions
 
@@ -36,4 +39,4 @@ Example changes:
 ./scripts/prepublish.sh
 ```
 
-This will prompt you to select the version bump type and update the versions in all `package.json` files in the repo.
+This will prompt you to select the version bump type and update the versions in the `package.json` files in the repo.
