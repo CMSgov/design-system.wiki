@@ -49,3 +49,7 @@ You should only ever publish the `master` branch to NPM. The script mentioned be
 ```
 ./scripts/publish.sh
 ```
+
+## 4) Update the documentation website
+
+Visit the "Docs site deploy process" page in Confluence for these instructions.
