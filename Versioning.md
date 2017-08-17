@@ -1,3 +1,5 @@
+The design system follows the [SemVer specification](http://semver.org/).
+
 ## Semantic Versioning
 
 #### Patch release
