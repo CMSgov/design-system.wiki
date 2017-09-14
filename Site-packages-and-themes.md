@@ -32,10 +32,10 @@ $color-primary: #ff0000;
 1. Then, run through the [Installation instructions](https://github.com/CMSgov/design-system/blob/master/CONTRIBUTING.md#running-locally) and confirm you can run and generate the design system's documentation locally. 
 1. Create a `themes` directory inside of the design system's `packages` directory:
    ```
-   mkdir -p  design-system/packages/themes
+   mkdir -p design-system/packages/themes
    ```
 1. Then place (or symlink) your theme's directory into the `packages/themes` directory:
    ```
-   ln -s  /absolute/path/to/theme/ design-system/packages/themes
+   ln -s /absolute/path/to/theme/ design-system/packages/themes
    ```   
 
