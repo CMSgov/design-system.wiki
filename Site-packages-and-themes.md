@@ -37,5 +37,14 @@ $color-primary: #ff0000;
 1. Then place (or symlink) your theme's directory into the `packages/themes` directory:
    ```
    ln -s /absolute/path/to/theme/ design-system/packages/themes
+   ```
+   At this point, the design system directory should have a file structure like...
+   ```
+   └── design-system
+       └── packages
+           ├── core
+           ├── themes
+           │   └── my-theme                    // this can be named whatever
+           └── other design system packages...
    ```   
 1. From the root of the design system's directory, you can now run `yarn start:theme` to generate documentation and preview your theme's styles. If you'd like to use the design system's tooling to also compile your theme's files, you can run `yarn build:theme`.
