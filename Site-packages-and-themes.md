@@ -38,5 +38,4 @@ $color-primary: #ff0000;
    ```
    ln -s /absolute/path/to/theme/ design-system/packages/themes
    ```   
-
-Now, from the root of the design system's directory, you can run `yarn start:theme` to generate documentation and preview your theme's styles. If you'd like to use the design system's tooling to also compile your theme's files, you can run `yarn build:theme`.
+1. From the root of the design system's directory, you can now run `yarn start:theme` to generate documentation and preview your theme's styles. If you'd like to use the design system's tooling to also compile your theme's files, you can run `yarn build:theme`.
