@@ -36,7 +36,7 @@ $color-primary: #ff0000;
    ```
 1. Then place (or symlink) your theme's directory into the `packages/themes` directory:
    ```
-   ln -s /absolute/path/to/theme/ design-system/packages/themes
+   ln -s /absolute/path/to/my-theme/ design-system/packages/themes
    ```
    At this point, the design system directory should have a file structure like...
    ```
