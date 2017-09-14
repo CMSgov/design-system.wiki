@@ -2,7 +2,7 @@ The design system supports the ability to "theme" certain aspects like its color
 
 ## Previewing and compiling themes
 
-The design system's tooling supports the ability to preview your project's theme in the context of the design system's documentation site. This can be a convenient way to see how your project's Sass affects the existing component styles.
+The design system's tooling supports the ability to preview your project's theme in the context of the design system's documentation site. This can be a convenient way to preview how your project's Sass affects the existing component styles.
 
 ### Setting it up
 
@@ -48,3 +48,7 @@ $color-primary: #ff0000;
            └── other design system packages...
    ```   
 1. From the root of the design system's directory, you can now run `yarn start:theme` to generate documentation and preview your theme's styles. If you'd like to use the design system's tooling to also compile your theme's files, you can run `yarn build:theme`.
+
+### Generating documentation for your theme
+
+Since your theme is now using the design system's tooling, this means you can also create new documentation pages from your theme's files using the same methods used for creating the design system's documentation! [Learn how to write documentation](https://github.com/CMSgov/design-system/wiki/writing-documentation). 
