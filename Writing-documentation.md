@@ -238,7 +238,7 @@ For internal/private props that you don't want to be displayed in the documentat
 
 # Markdown pages
 
-For the most part, documentation will be generated from CSS and JS comments as detailed above. However, there might be cases where you need to create a page that's not associated with another file. In these cases, you can create a markdown file in the `docs/src/pages` directory. Each file in this directory will be rendered as an HTML page when the documentation is built. The filename will be used as the slug of the generated page.
+For the most part, documentation will be generated from CSS and JS comments as detailed above. However, there might be cases where you need to create a page that's not associated with another file. In these cases, you can create a markdown file in the `packages/docs/src/pages` directory. Each file in this directory will be rendered as an HTML page when the documentation is built. The filename will be used as the slug of the generated page.
 
 The format of these markdown pages follow the same format as Jekyll pages:
 
@@ -257,3 +257,7 @@ weight: 100
 ### Body
 
 The content of the page comes after the front-matter section. You can write your content using a mix of Markdown and HTML.
+
+### Themes
+
+To override a Markdown page from a [theme](https://github.com/cmsgov/design-system/wiki/site-packages-and-themes), create a Markdown file with the same filename as the one you're overriding in a `src/pages` sub-directory (ie. `packages/themes/my-theme/src/pages/getting-started.md`
