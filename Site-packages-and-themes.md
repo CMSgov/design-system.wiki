@@ -34,7 +34,7 @@ $color-primary: #ff0000;
    ```
    mkdir -p design-system/packages/themes
    ```
-1. Then place (or symlink) your theme's directory into the `packages/themes` directory:
+1. Then place or symlink your theme's directory into `packages/themes`. Here's an example of how to symlink your directory if you don't want to copy the files over:
    ```
    ln -s /absolute/path/to/my-theme/ design-system/packages/themes
    ```
