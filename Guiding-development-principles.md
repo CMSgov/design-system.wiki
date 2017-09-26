@@ -25,7 +25,7 @@ Here are a few examples of how the design system favors clarity over succinctnes
 
 The names and phrasing of the design system's parts should still make sense when a different theme is applied. 
 
-For example, the default text color in the design system is black('ish) and the default inverse text color is white, however a project can override each of these values. Therefore, the utility class names for theses colors are `ds-u-color--base` and `ds-u-color--base-inverse` respectively. A bad example of names for these would be `ds-u-color--base` and `ds-u-color--base-white`. 
+For example, the default text color in the design system is black('ish) and the default inverse text color is white, however a project can override each of these values. Therefore, the utility class names for theses colors are `ds-u-color--base` and `ds-u-color--base-inverse` respectively. A bad example of names for these would be `ds-u-color--black` and `ds-u-color--white`. 
 
 ## Variations exist only when they can't be achieved with a utility class
 
