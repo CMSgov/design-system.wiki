@@ -50,7 +50,10 @@ Supported flags:
 
 - **`@hide-example`** Hides the example and code snippet. Useful for rendering just the prop docs for React components.
 - **`@hide-markup`** Hides the code snippet.
-- **`@react-component [COMPONENT DISPLAY NAME]`** Displays the React component's example and `PropType` documentation. Example: `@react-component Button`. See [File naming](#file-naming) above for more info.
+- **`@react-component [NAME]`** Displays the React component's example and `PropType` documentation. 
+  - where `[NAME]` is a component's name relative to the source documentation file, or a path (without a file extension) relative to `packages`
+    **Example**: `@react-component Button` or `@react-component core/src/Components/Button/Button`. See [File naming](#file-naming) above for more info.
+- **`@react-example [NAME]` Displays an example using this React component.
 - **`@responsive`** Renders breakpoint toggles for the markup example.
 - **`@status [VALUE]`** Displays a status badge. Supported values: `alpha`, `beta`.
 - **`@uswds [URL]`** Marks the component as a US Web Design Standard component. Enter the URL so the documentation can link to the corresponding USWDS page.
