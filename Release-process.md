@@ -2,28 +2,15 @@ Below are the steps for creating a new release and publishing it to NPM.
 
 ## 1) Create a release commit
 
-#### Run prepublish script
+1. **Run prepublish script**: From the root of your local git repo, run the following to bump the [version](versioning), build the documentation, and transpile + bundle `dist` assets.
 
-From the root of your local git repo, run the following to bump the [version](versioning), build the documentation, and transpile + bundle `dist` assets.
-
-```
-./scripts/prepublish.sh
-```
-
-#### Commit and push to `staging` branch:
-
-```
-git commit -a -m "Prepare release v[1.1.0]"
-```
-
-## 2) Create a GitHub release
-
-#### Create and merge a pull request against `master`
-
-1. For the pull request title, use the version (ie. `v1.1.0`)
-2. Merge using GitHub's **merge commit** option
-   - For the commit **title**, use the version (ie. `v1.1.0`)
-   - For the commit **description**, enter the pull request's number. (You can simply move the default merge commit title to the description).
+   ```
+   ./scripts/prepublish.sh
+   ```
+1. Commit and push to `master`:
+   ```
+   git commit -a -m "Release v[1.1.0]"
+   ```
 
 #### Create a release
 
