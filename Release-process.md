@@ -28,7 +28,7 @@ Below are the steps for creating a new release and publishing it to NPM.
 ## 2) Publish to NPM
 
 1. Ensure you're logged into NPM as `cmsgov`: `npm whoami`
-1. **Build the package**: From the root of your local git repo, run the following to publish the release to NPM. This will run `npm publish` for each public package in `packages/`. 
+1. **Publish packages**: From the root of your local git repo, run the following to publish the release to NPM. This will run `npm publish` for each public package in `packages/`. 
 
    You should only ever publish the `master` branch to NPM. The script mentioned below will checkout the `master` branch if it isn't currently the `HEAD`.
 
