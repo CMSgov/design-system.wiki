@@ -27,7 +27,7 @@ Below are the steps for creating a new release and publishing it to NPM.
   ## 📦 Internal
   ```
 
-## 3) Publish to NPM
+## 2) Publish to NPM
 
 From the root of your local git repo, run the following to publish the release to NPM. This will run `npm publish` for each public package in `packages/`. 
 
@@ -37,6 +37,6 @@ You should only ever publish the `master` branch to NPM. The script mentioned be
 ./scripts/publish.sh
 ```
 
-## 4) Update the documentation website
+## 3) Update the documentation website
 
 Visit the "Docs site deploy process" page in Confluence for these instructions.
