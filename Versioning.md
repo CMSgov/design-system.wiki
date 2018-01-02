@@ -8,7 +8,7 @@ Bug fixes and other minor changes: Increment the last number, e.g. `1.0.1`
 
 Example changes:
 
-- Backwards compatible Sass bug fixes
+- Backwards compatible Sass/JS bug fixes
 - Tiny visual changes to make the UI more consistent
 
 #### Minor release
