@@ -49,7 +49,7 @@ $color-primary: #ff0000;
            └── other packages...
    ```   
    Note: You may be tempted to symlink your theme into the `packages/themes` directory, but unfortunately this won't work due to the way Lerna manages dependencies. [See this issue for more info](https://github.com/lerna/lerna/issues/1068).
-1. From the root of the design system's directory, you can now run `yarn start:theme` to generate documentation and preview your theme's styles. If you'd like to use the design system's tooling to also compile your theme's files, you can run `yarn build:theme`.
+1. From the root of the design system's directory, you can now run `yarn install` to install and symlink your theme's dependencies. After any dependencies are installed, run **`yarn start:theme`** to generate documentation and preview your theme's styles. If you'd like to use the design system's tooling to also compile your theme's files, you can run **`yarn build:theme`**.
 
 ### Generating documentation for your theme
 
