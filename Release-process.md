@@ -25,6 +25,12 @@ Below are the steps for creating a new release and publishing it to NPM.
       ## 📦 Internal
       ```
 
+    ProTip: To view a log of commits since the last release, run:
+    ```
+    git log `git describe --tags --abbrev=0`..HEAD --oneline
+    ```
+
+
 ## 2) Publish to NPM
 
 1. Ensure you're logged into NPM as `cmsgov`: `npm whoami`
