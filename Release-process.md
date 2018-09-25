@@ -34,6 +34,7 @@ Below are the steps for creating a new release and publishing it to NPM.
 ## 2) Publish to NPM
 
 1. Ensure you're logged into NPM as `cmsgov`: `npm whoami`
+  1. To use an access token, edit your `~/.npmrc` file so the contents are `//registry.npmjs.org/:_authToken={token}`
 1. Ensure tests pass locally: `yarn test`
 1. **Publish packages**: From the root of your local git repo, run the following to publish the release to NPM. This will run `npm publish` for each public package in `packages/`. 
 
