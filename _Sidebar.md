@@ -1,19 +1,19 @@
 ### General info
 
-- [FAQ](faq)
+- [FAQ](https://github.com/CMSgov/design-system/blob/master/guides/FAQ.md)
 
 ### Contributing
 
-- [Guiding principles](guiding-development-principles)
-- [Pattern lifecycle](Pattern-lifecycle)
-- [Coding guidelines](coding-guidelines)
-- [Writing documentation](writing-documentation)
+- [Guiding principles](https://github.com/CMSgov/design-system/blob/master/guides/GUIDING-PRINCIPLES.md)
+- [Pattern lifecycle](https://github.com/CMSgov/design-system/blob/master/guides/PATTERN-LIFECYCLE.md)
+- [Coding guidelines](https://github.com/CMSgov/design-system/blob/master/guides/CODING-GUIDELINES.md)
+- [Writing documentation](https://github.com/CMSgov/design-system/blob/master/guides/WRITING-DOCUMENTATION.md)
 
 ### Releases
 
-- [Release process](release-process)
-- [Versioning](versioning)
+- [Release process](https://github.com/CMSgov/design-system/blob/master/guides/RELEASE-PROCESS.md)
+- [Versioning](https://github.com/CMSgov/design-system/blob/master/guides/VERSIONING.md)
 
 ### Advanced
 
-- [Site packages and themes](site-packages-and-themes)
+- [Site packages and themes](https://github.com/CMSgov/design-system/blob/master/guides/SITE-PACKAGES-AND-THEMES.md)
