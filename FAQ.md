@@ -1,1 +1,0 @@
-See the FAQ page here - https://github.com/CMSgov/design-system/blob/master/guides/FAQ.md
