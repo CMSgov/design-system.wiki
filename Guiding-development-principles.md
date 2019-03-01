@@ -1,1 +1,0 @@
-See the Guiding principles page here - https://github.com/CMSgov/design-system/blob/master/guides/GUIDING-PRINCIPLES.md
