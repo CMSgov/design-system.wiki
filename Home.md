@@ -1,3 +1,23 @@
 # Hi 👋 
 
-You're at the root of the design system Wiki. In the wiki you'll find additional information mostly related to our processes, principles, and general information that doesn't yet have a spot on the website. Browse the topics in the sidebar for more info!
+You're at the root of the design system Wiki. 
+
+### General info
+
+- [FAQ](https://github.com/CMSgov/design-system/blob/master/guides/FAQ.md)
+
+### Contributing
+
+- [Guiding principles](https://github.com/CMSgov/design-system/blob/master/guides/GUIDING-PRINCIPLES.md)
+- [Pattern lifecycle](https://github.com/CMSgov/design-system/blob/master/guides/PATTERN-LIFECYCLE.md)
+- [Coding guidelines](https://github.com/CMSgov/design-system/blob/master/guides/CODING-GUIDELINES.md)
+- [Writing documentation](https://github.com/CMSgov/design-system/blob/master/guides/WRITING-DOCUMENTATION.md)
+
+### Releases
+
+- [Release process](https://github.com/CMSgov/design-system/blob/master/guides/RELEASE-PROCESS.md)
+- [Versioning](https://github.com/CMSgov/design-system/blob/master/guides/VERSIONING.md)
+
+### Advanced
+
+- [Site packages and themes](https://github.com/CMSgov/design-system/blob/master/guides/SITE-PACKAGES-AND-THEMES.md)
