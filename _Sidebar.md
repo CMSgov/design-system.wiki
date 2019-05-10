@@ -11,8 +11,8 @@
 
 ### Releases
 
-- [Release process](https://github.com/CMSgov/design-system/blob/master/guides/RELEASE-PROCESS.md)
-- [Versioning](https://github.com/CMSgov/design-system/blob/master/guides/VERSIONING.md)
+- [Release process]https://github.com/CMSgov/design-system/blob/master/guides/RELEASE-PROCESS.md)
+- [Versioning](https://github.com/CMSgov/design-system/blob/master/guides/RELEASE-PROCESS.md#versioning)
 
 ### Advanced
 
